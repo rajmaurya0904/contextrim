@@ -2,7 +2,7 @@
 
 **Analyzes Claude Code and Codex session transcripts to report token waste from repeated file reads, oversized tool outputs and context bloat, with concrete suggestions. For heavy agent users trying to control runaway costs.**
 
-<!-- THE PROBLEM: 2-3 concrete lines on the annoying thing this removes. -->
+Agents frequently reread identical files, generate oversized tool outputs, and let session transcripts bloat, all of which waste valuable tokens and drive up costs.
 
 ## Example
 
