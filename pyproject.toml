@@ -1,6 +1,6 @@
 [project]
 name = "contextrim"
-version = "0.1.0"
+version = "0.1.1"
 description = "Analyzes Claude Code and Codex session transcripts to report token waste from repeated file reads, oversized tool outputs and context bloat, with concrete suggestions. For heavy agent users trying to control runaway costs."
 requires-python = ">=3.11"
 license = { text = "MIT" }

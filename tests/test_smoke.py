@@ -4,4 +4,4 @@ import contextrim
 
 
 def test_version_is_set() -> None:
-    assert contextrim.__version__ == "0.1.0"
+    assert contextrim.__version__ == "0.1.1"
